@@ -10,6 +10,7 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    "Portfolio 3D particle version-html/**",
   ]),
 ]);
 

@@ -1,0 +1,95 @@
+:root {
+  --disp: var(--font-anybody), "Archivo Black", "Arial Black", sans-serif;
+  --body: var(--font-instrument), "Inter", "Segoe UI", sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #1b2fe0;
+}
+
+a {
+  color: inherit;
+}
+
+a:hover {
+  color: #ffb726;
+}
+
+.page-root {
+  position: relative;
+  isolation: isolate;
+  overflow-x: clip;
+  color: #f4f7ff;
+  font: 400 17px/1.55 var(--body);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+.page-root main,
+.page-root footer {
+  position: relative;
+  z-index: 1;
+}
+
+.page-root :focus-visible {
+  outline: 3px solid var(--a, #ffb726);
+  outline-offset: 4px;
+  border-radius: 8px;
+}
+
+.gl-canvas {
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: 0;
+  display: block;
+  pointer-events: none;
+}
+
+.live .gl-canvas {
+  position: fixed;
+}
+
+/* Section theme tokens */
+[data-sec="ultra"] {
+  --g: #1b2fe0;
+  --i: #f4f7ff;
+  --m: #d3dbff;
+  --a: #ffb726;
+  --l: rgba(244, 247, 255, 0.34);
+}
+
+[data-sec="paper"] {
+  --g: #eef1fb;
+  --i: #0a1145;
+  --m: #434a78;
+  --a: #1b2fe0;
+  --l: rgba(10, 17, 69, 0.22);
+}
+
+[data-sec="navy"] {
+  --g: #070c33;
+  --i: #f4f7ff;
+  --m: #b4beee;
+  --a: #ffb726;
+  --l: rgba(180, 190, 238, 0.3);
+}
+
+[data-sec="gold"] {
+  --g: #ffb726;
+  --i: #0a1145;
+  --m: #33306a;
+  --a: #1b2fe0;
+  --l: rgba(10, 17, 69, 0.34);
+}
+
+.section-band {
+  position: relative;
+  background: var(--g);
+  color: var(--i);
+}
+
+.gl-on .section-band {
+  background: transparent;
+}
